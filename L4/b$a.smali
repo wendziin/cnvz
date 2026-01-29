@@ -1,0 +1,14 @@
+.class abstract synthetic LL4/b$a;
+.super Ljava/lang/Object;
+.source "r8-map-id-3f3230617bb5ca4e7f576f739061694b162197020bf372f1e67eacbcafc12f77"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LL4/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1008
+    name = null
+.end annotation
